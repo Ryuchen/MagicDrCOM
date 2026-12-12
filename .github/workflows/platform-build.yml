@@ -3,7 +3,7 @@ name: Multi Platform Building Jobs
 on:
   push:
     branches:
-      - master
+      - main
 
 env:
   PYTHON_VERSION: '3.7'
@@ -18,7 +18,7 @@ jobs:
       - name: Check source code
         uses: actions/checkout@master
         with:
-          ref: master
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@master
@@ -55,7 +55,7 @@ jobs:
       - name: Check source code
         uses: actions/checkout@master
         with:
-          ref: master
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@master
@@ -96,7 +96,7 @@ jobs:
       - name: Check source code
         uses: actions/checkout@master
         with:
-          ref: master
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@master

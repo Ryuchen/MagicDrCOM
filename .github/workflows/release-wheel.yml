@@ -16,7 +16,7 @@ jobs:
       - name: Check source code
         uses: actions/checkout@master
         with:
-          ref: master
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@master
